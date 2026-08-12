@@ -1,0 +1,75 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "gM3RTYmKPt5k",
+        "outputId": "f2809b16-a545-40ff-846c-aba5cc1e9fee"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Starting traffic light simulation...\n",
+            "\n",
+            "--- Cycle 1 ---\n",
+            "Traffic Light is: RED\n",
+            "Traffic Light is: GREEN\n",
+            "Traffic Light is: YELLOW\n",
+            "\n",
+            "--- Cycle 2 ---\n",
+            "Traffic Light is: RED\n",
+            "Traffic Light is: GREEN\n",
+            "Traffic Light is: YELLOW\n",
+            "\n",
+            "--- Cycle 3 ---\n",
+            "Traffic Light is: RED\n",
+            "Traffic Light is: GREEN\n",
+            "Traffic Light is: YELLOW\n",
+            "\n",
+            "Traffic light simulation finished.\n"
+          ]
+        }
+      ],
+      "source": [
+        "import time\n",
+        "\n",
+        "def traffic_light_simulation(cycles=3):\n",
+        "    colors = ['red', 'green', 'yellow']\n",
+        "    durations = {'red': 5, 'green': 5, 'yellow': 2} # in seconds\n",
+        "\n",
+        "    print(\"Starting traffic light simulation...\")\n",
+        "\n",
+        "    for cycle in range(cycles):\n",
+        "        print(f\"\\n--- Cycle {cycle + 1} ---\")\n",
+        "        for color in colors:\n",
+        "            print(f\"Traffic Light is: {color.upper()}\")\n",
+        "            time.sleep(durations[color])\n",
+        "\n",
+        "    print(\"\\nTraffic light simulation finished.\")\n",
+        "\n",
+        "# Run the simulation for 3 cycles\n",
+        "traffic_light_simulation(cycles=3)"
+      ]
+    }
+  ]
+}
